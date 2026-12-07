@@ -1,0 +1,227 @@
+{
+  "capturedAt": "2026-10-08",
+  "source": "Déploiements GitHub Pages publics",
+  "brandSource": "external_website/src/assets/brand/antlLogo.png",
+  "templates": [
+    {
+      "id": "01",
+      "url": "https://antl-software.github.io/antl-landing-page-template-01/",
+      "screenshots": [
+        {
+          "file": "01-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "01-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "01-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "01-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "url": "https://antl-software.github.io/antl-landing-page-template-02/",
+      "screenshots": [
+        {
+          "file": "02-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "02-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "02-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "02-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "url": "https://antl-software.github.io/antl-landing-page-template-03/",
+      "screenshots": [
+        {
+          "file": "03-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "03-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000,
+          "capturedAt": "2026-10-20",
+          "verifiedImages": [
+            "Primavera",
+            "Mike Vera",
+            "Lavande Spezia"
+          ]
+        },
+        {
+          "file": "03-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "03-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "url": "https://antl-software.github.io/antl-landing-page-template-04/",
+      "screenshots": [
+        {
+          "file": "04-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "04-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "04-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "04-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "url": "https://antl-software.github.io/antl-landing-page-template-05/",
+      "screenshots": [
+        {
+          "file": "05-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "05-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "05-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "05-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "url": "https://antl-software.github.io/antl-landing-page-template-06/",
+      "screenshots": [
+        {
+          "file": "06-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "06-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "06-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "06-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "capturedAt": "2026-10-15",
+      "commit": "7a67909cf5f817df11c93becfd188cc9977e0ba9"
+    },
+    {
+      "id": "07",
+      "url": "https://antl-software.github.io/antl-landing-page-template-07/",
+      "capturedAt": "2026-10-15",
+      "commit": "78fe273e9f068ae8ac55fa0229e84fc321788e68",
+      "screenshots": [
+        {
+          "file": "07-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "07-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "07-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "07-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "url": "https://antl-software.github.io/antl-landing-page-template-08/",
+      "capturedAt": "2026-10-15",
+      "commit": "4d62bfbc9149dd0eeb7dc51f35c00f919c2412dd",
+      "screenshots": [
+        {
+          "file": "08-desktop-home.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "08-desktop-detail.jpg",
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "file": "08-mobile-home.jpg",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "file": "08-mobile-detail.jpg",
+          "width": 390,
+          "height": 844
+        }
+      ]
+    }
+  ]
+}

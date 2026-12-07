@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ndecr.github.io/sites-showcase/sitemap.xml
