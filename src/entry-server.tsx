@@ -21,8 +21,8 @@ export const structuredData = {
     },
     {
       "@type": "CollectionPage", "@id": "https://ndecr.github.io/sites-showcase/#webpage",
-      url: "https://ndecr.github.io/sites-showcase/", name: "Création de sites web à Rochefort : nos démos | Nicolas Decressac",
-      description: "Sites vitrines, boutiques en ligne et réservation pour les commerçants, artisans et PME de Rochefort et Charente-Maritime. Découvrez les démos Nicolas Decressac.",
+      url: "https://ndecr.github.io/sites-showcase/", name: "Création de sites web à La Rochelle : nos démos | Nicolas Decressac",
+      description: "Sites vitrines, boutiques en ligne et réservation pour les commerçants, artisans et PME de La Rochelle et Charente-Maritime. Découvrez les démos Nicolas Decressac.",
       inLanguage: "fr-FR", isPartOf: { "@id": "https://ndecr.github.io/sites-showcase/#website" },
       about: { "@id": "https://ndecr.github.io/sites-showcase/#service" }, mainEntity: { "@id": "https://ndecr.github.io/sites-showcase/#catalogue" },
     },
@@ -30,7 +30,7 @@ export const structuredData = {
       "@type": "Service", "@id": "https://ndecr.github.io/sites-showcase/#service",
       name: "Création de sites web personnalisés", serviceType: "Sites vitrines, e-commerce et réservation",
       provider: { "@id": "https://ndecressac.fr/#organization" },
-      areaServed: ["Rochefort", "Charente-Maritime"], url: site.contactUrl,
+      areaServed: ["La Rochelle", "Charente-Maritime"], url: site.contactUrl,
     },
     {
       "@type": "ItemList", "@id": "https://ndecr.github.io/sites-showcase/#catalogue",
